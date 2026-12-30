@@ -18,3 +18,20 @@ public:
         return dist[k - 1];
     }
 };   
+
+// hash map approch with complexity 0(n)
+
+
+class Solution {
+public:
+    string kthDistinct(vector<string>& arr, int k) {
+        unordered_map<string, int> cnt;
+        for (const auto& s : arr)
+            {cnt[s]++;}
+        k = k-1;
+        for (const auto& s : arr)
+            if (cnt[s] == 1 && k-- == 0)
+                return s;
+        return "";
+    }
+};   
