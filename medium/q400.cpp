@@ -55,5 +55,5 @@ int findNthDigit(int n) {
     }
     long long num = start + (n - 1) / digitSize;
     int idx = (n - 1) % digitSize;
-    return to_string(num)[idx] - '0';
+    return to_string(num)[idx] - '0'; // converted the number to string to get the nth element easyly 
 }   
